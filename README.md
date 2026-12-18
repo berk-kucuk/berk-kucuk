@@ -1,98 +1,43 @@
 <div align="center">
-  
-# Berk Küçük
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Co-Founder+%26+Co-CEO+%40+FluxAI;Building+AI+systems+that+think...;Breaking+systems+that+don't...;LLMs+%7C+Threat+Detection+%7C+Autonomous+Agents)](https://git.io/typing-svg)
+<a href="https://mazelinux.com.tr"><img src="assets/hero.svg" width="100%" alt="Berk Küçük, creator of Maze Linux. The everyday Linux desktop, secure and smart by default."/></a>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/berkkucukk.com.tr-000000?style=flat-square&logo=safari&logoColor=white)](https://berkkucukk.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/berkkucukk)
-[![GitHub followers](https://img.shields.io/github/followers/berk-kucuk?style=flat-square&color=000000&labelColor=000000&logo=github)](https://github.com/berk-kucuk)
-[![Profile Views](https://komarev.com/ghpvc/?username=berk-kucuk&style=flat-square&color=000000&label=views)](https://github.com/berk-kucuk)
+<a href="https://mazelinux.com.tr"><img src="assets/links/site.svg" height="40" alt="Maze Linux website"/></a> <a href="https://github.com/berk-kucuk/Maze-Linux"><img src="assets/links/github.svg" height="40" alt="Maze Linux on GitHub"/></a> <a href="https://berkkucukk.com.tr"><img src="assets/links/web.svg" height="40" alt="berkkucukk.com.tr"/></a> <a href="https://linkedin.com/in/berkkucukk"><img src="assets/links/linkedin.svg" height="40" alt="LinkedIn"/></a> <a href="mailto:berkkucukk@proton.me"><img src="assets/links/mail.svg" height="40" alt="Email"/></a>
 
-</div>
+<br/>
 
----
+<img src="assets/about.svg" width="100%" alt="I build Maze Linux, an Arch-based desktop meant for everyday use: KDE Plasma 6 on Wayland, local AI through Ollama, a full Secure Boot chain, automatic snapshots and a family of in-house apps. I'm also Co-Founder and Co-CEO of FluxAI. Building on Linux since 2020; older repositories moved over from a previous account in March 2026."/>
 
-## About
+<br/>
 
-Co-Founder & Co-CEO of **FluxAI** — building AI systems at the intersection of artificial intelligence and offensive security. I develop threat detection models, autonomous agents, and AI-powered tooling, mostly in Python, mostly on Linux.
+<img src="assets/h-maze.svg" width="100%" alt="Maze Linux: the everyday Linux desktop, secure and smart by default."/>
 
----
+<a href="https://mazelinux.com.tr"><img src="assets/showcase.webp" width="100%" alt="Maze Store, Maze Vault and Maze Backup on Maze Linux"/></a>
 
-## Focus
+<br/>
 
-| | Area | What I work on |
-|---|---|---|
-| `01` | **Artificial Intelligence** | LLMs, Neural Networks, Autonomous Agents, AI-powered Security Tooling |
-| `02` | **Cybersecurity** | Penetration Testing, Threat Detection, Offensive & Defensive Research |
-| `03` | **Linux & Systems** | Kernel Internals, OS Hardening, Shell Scripting, Terminal-first Tooling |
+<img src="assets/highlights.svg" width="100%" alt="KDE Plasma 6 on Wayland · Secure Boot with a Maze-signed kernel image · btrfs snapshots around every update · Local AI with Ollama · Signed package repository · Zero telemetry"/>
 
----
+<br/>
 
-## Stack
+<img src="assets/h-apps.svg" width="100%" alt="The Maze apps"/>
 
-**AI / ML**
+<a href="https://github.com/berk-kucuk/Maze-AI"><img src="assets/apps/ai.svg" width="32%" alt="Maze AI: Agentic assistant on local models via Ollama."/></a> <a href="https://github.com/berk-kucuk/maze-guard"><img src="assets/apps/guard.svg" width="32%" alt="Maze Guard: Public Wi-Fi watchdog: MITM detection and firewall control."/></a> <a href="https://github.com/berk-kucuk/QLAM"><img src="assets/apps/qlam.svg" width="32%" alt="Qlam: Warn-first antivirus with on-access protection for your files."/></a>
+<a href="https://github.com/berk-kucuk/entropy-shield"><img src="assets/apps/entropy.svg" width="32%" alt="Entropy Shield: Tor, DNSCrypt, I2P and onion services from one switchboard."/></a> <a href="https://github.com/berk-kucuk/maze-vault"><img src="assets/apps/vault.svg" width="32%" alt="Maze Vault: Bitwarden-compatible password manager for your own Vaultwarden."/></a> <a href="https://github.com/berk-kucuk/maze-capsule"><img src="assets/apps/capsule.svg" width="32%" alt="Maze Capsule: Seal your files in encrypted capsules (gocryptfs, no root)."/></a>
+<a href="https://github.com/berk-kucuk/maze-backup"><img src="assets/apps/backup.svg" width="32%" alt="Maze Backup: Encrypted backups to USB, rsync.net, Nextcloud, Google Drive or SFTP."/></a> <a href="https://github.com/berk-kucuk/maze-store"><img src="assets/apps/store.svg" width="32%" alt="Maze Store: Every Maze app in one place, from the signed [mazelinux] repo."/></a> <a href="https://github.com/berk-kucuk/Maze-Connect"><img src="assets/apps/connect.svg" width="32%" alt="Maze Connect: Pair your phone over the LAN with pinned mutual TLS."/></a>
+<a href="https://github.com/berk-kucuk/maze-cloak"><img src="assets/apps/cloak.svg" width="32%" alt="Maze Cloak: Randomise your MAC address, per network or on a schedule."/></a> <a href="https://github.com/berk-kucuk/maze-glovebox"><img src="assets/apps/glovebox.svg" width="32%" alt="Maze Glovebox: Open a suspicious file in a sealed box: no network, none of your files."/></a> <a href="https://github.com/berk-kucuk/maze-scrub"><img src="assets/apps/scrub.svg" width="32%" alt="Maze Scrub: See what your photos and documents reveal about you, then remove it."/></a>
+<a href="https://github.com/berk-kucuk/Haze"><img src="assets/apps/haze.svg" width="32%" alt="Haze: Anonymous, end-to-end encrypted P2P chat over Tor."/></a> <a href="https://github.com/berk-kucuk/HazeDrop"><img src="assets/apps/hazedrop.svg" width="32%" alt="HazeDrop: Send files anonymously over Tor with the Haze protocol."/></a> <a href="https://github.com/berk-kucuk/maze-terminal"><img src="assets/apps/terminal.svg" width="32%" alt="Maze Terminal: The Maze Linux terminal, built on QTerminal."/></a>
 
-![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python)
-![PyTorch](https://img.shields.io/badge/PyTorch-000?style=flat-square&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-000?style=flat-square&logo=tensorflow)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-000?style=flat-square&logo=scikit-learn)
-![Keras](https://img.shields.io/badge/Keras-000?style=flat-square&logo=keras)
-![NumPy](https://img.shields.io/badge/NumPy-000?style=flat-square&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-000?style=flat-square&logo=pandas)
-![LangChain](https://img.shields.io/badge/LangChain-000?style=flat-square&logo=chainlink)
+<br/>
 
-**Infrastructure**
+<img src="assets/h-stack.svg" width="100%" alt="Stack"/>
 
-![Linux](https://img.shields.io/badge/Linux-000?style=flat-square&logo=linux)
-![Arch](https://img.shields.io/badge/Arch-000?style=flat-square&logo=archlinux)
-![Bash](https://img.shields.io/badge/Bash-000?style=flat-square&logo=gnu-bash)
-![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git)
-![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust)
-![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi)
+<img src="assets/stack.svg" width="100%" alt="Python, C++, Kotlin, Rust, QML, Shell · Qt 6 / PyQt6, KDE Plasma, Jetpack Compose, Wayland · Arch Linux, systemd, nftables, AppArmor, Secure Boot, btrfs · Ollama, PyTorch, TensorFlow, LLM agents"/>
 
----
+<br/>
 
-## Projects
+<a href="https://mazelinux.com.tr"><img src="assets/footer.svg" width="42%" alt="Maze Linux, mazelinux.com.tr"/></a>
 
-| Project | Description | Stack |
-|---|---|---|
-| [**Haze**](https://github.com/berk-kucuk) | Anonymous P2P group chat over Tor. No accounts. No logs. No trace. | `Python` `Tor` |
-| [**LexForm**](https://lexform.com.tr) | AI platform automating legal document workflows for lawyers | `Python` `NLP` `FastAPI` |
-| [**Maze Linux**](https://mazelinux.berkkucukk.com.tr) | AI-integrated Arch Linux distribution with intelligent system management | `Linux` `Arch` `AI` |
-| [**EntropyShield**](https://entropy-shield.berkkucukk.com) | Layered privacy stack — Tor + DNSCrypt + I2P + Onion Server in one GUI | `Python` `PyQt6` `nftables` |
-| [**Gaze**](https://gaze.berkkucukk.com) | Connection leak tester — WebRTC, DNS, IPv6, browser fingerprinting | `JavaScript` `Privacy` |
-| [**Linux Chan AI**](https://github.com/berk-kucuk/Linux-Chan-AI) | Anime-style AI desktop assistant with voice, shell execution, multi-agent routing | `PyQt5` `Gemini` `gTTS` |
-
----
-
-## Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=berk-kucuk&theme=dark&hide_border=true&background=000000&stroke=222222&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=666666&dates=444444&currStreakNum=ffffff&sideNums=ffffff" width="49%"/>
-
-</div>
-
----
-
-## Website
-
-<div align="center">
-
-<a href="https://berkkucukk.com.tr">
-  <img src="https://api.microlink.io/?url=https://berkkucukk.com.tr&screenshot=true&meta=false&embed=screenshot.url" width="80%" alt="berkkucukk.com.tr"/>
-</a>
-
-**[→ berkkucukk.com.tr](https://berkkucukk.com.tr)**
-
-</div>
-
----
-
-<div align="center">
-<sub>berkkucukk@proton.me · Ankara, Turkey</sub>
 </div>
